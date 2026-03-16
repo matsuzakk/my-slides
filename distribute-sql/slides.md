@@ -1,9 +1,9 @@
 ---
 theme: default
-title: Cloudflare Stack から学ぶ エッジコンピューティングにおける分散SQL
+title: Cloudflare Stack から学ぶ エッジコンピューティングにおける分散SQLite
 titleTemplate: "%s"
 info: |
-  ## Cloudflare Stack から学ぶ エッジコンピューティングにおける分散SQL
+  ## Cloudflare Stack から学ぶ エッジコンピューティングにおける分散SQLite
   Edge Compute / Distributed SQLite / DBアーキテクチャの変化
 drawings:
   persist: false
@@ -14,7 +14,7 @@ layout: cover
 class: text-center
 ---
 # Cloudflare Stack から学ぶ
-## エッジコンピューティングにおける分散SQL
+## エッジコンピューティングにおける分散SQLite
 
 Edge Compute • Distributed SQLite • DBアーキテクチャの変化
 
@@ -389,7 +389,7 @@ class: gap-8
 
 ---
 
-# 実は、分散SQLってAIエージェント開発と相性が良い
+# 実は、分散SQLiteってAIエージェント開発と相性が良い
 
 <div class="grid grid-cols-2 gap-6 mt-6">
 
@@ -451,7 +451,7 @@ class: text-center
 
 
 <div class="text-lg">
-  AIエージェント時代、分散SQL注目してみても良いかも 🚀
+  AIエージェント時代、分散SQLite注目してみても良いかも 🚀
 </div>
 
 <div class="pt-8 text-sm text-gray-500">
