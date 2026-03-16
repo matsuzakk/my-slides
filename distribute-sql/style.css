@@ -1,0 +1,135 @@
+/* グローバルスタイル - 視認性・レイアウト改善 */
+
+/* スライド全体の余白 */
+.slidev-layout {
+  padding: 2rem 3rem !important;
+}
+
+/* 見出しの階層と余白 */
+.slidev-layout h1 {
+  font-size: 2.25rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 1.25rem !important;
+  line-height: 1.3 !important;
+}
+
+.slidev-layout h2 {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  margin: 1.5rem 0 0.75rem 0 !important;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid rgba(125, 125, 125, 0.3);
+}
+
+.slidev-layout h3 {
+  font-size: 1.15rem !important;
+  font-weight: 600 !important;
+  margin: 1rem 0 0.5rem 0 !important;
+}
+
+/* リストの余白と行間 */
+.slidev-layout ul {
+  margin: 0.75rem 0 !important;
+  padding-left: 1.5rem !important;
+  line-height: 1.8 !important;
+}
+
+.slidev-layout li {
+  margin-bottom: 0.5rem !important;
+}
+
+/* テーブルのスタイル */
+.slidev-layout table {
+  width: 100% !important;
+  margin: 1rem 0 !important;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.slidev-layout th,
+.slidev-layout td {
+  padding: 0.75rem 1rem !important;
+  text-align: left;
+  border: none !important;
+}
+
+.slidev-layout th {
+  background: rgba(99, 102, 241, 0.15) !important;
+  font-weight: 600 !important;
+  font-size: 0.95rem !important;
+}
+
+.slidev-layout tr:nth-child(even) td {
+  background: rgba(0, 0, 0, 0.02) !important;
+}
+
+.slidev-layout tr:hover td {
+  background: rgba(99, 102, 241, 0.05) !important;
+}
+
+/* コードブロック */
+.slidev-layout pre {
+  margin: 1rem 0 !important;
+  padding: 1rem 1.25rem !important;
+  border-radius: 8px;
+  font-size: 0.9rem !important;
+  line-height: 1.6 !important;
+}
+
+.slidev-layout pre code {
+  font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+}
+
+/* カード風コンテナ */
+.slide-card {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin: 1rem 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* two-cols のバランス */
+.slidev-layout.two-columns {
+  gap: 2.5rem !important;
+}
+
+.slidev-layout.two-columns .col-left,
+.slidev-layout.two-columns .col-right {
+  padding: 0 0.5rem;
+}
+
+/* フロー図の強調 */
+.flow-box {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(139, 92, 246, 0.08) 100%);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* 対比表示用 */
+.vs-badge {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.vs-badge.left {
+  background: rgba(59, 130, 246, 0.2);
+  color: rgb(37, 99, 235);
+}
+
+.vs-badge.right {
+  background: rgba(34, 197, 94, 0.2);
+  color: rgb(22, 163, 74);
+}

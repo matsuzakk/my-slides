@@ -1,0 +1,34 @@
+# 依存関係
+node_modules/
+
+# ビルド出力
+dist/
+*.local
+
+# パッケージマネージャー
+.pnpm-store/
+.npm/
+.yarn/
+.yarnrc.yml
+
+# ログ・キャッシュ
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.vite/
+.cache/
+
+# 環境変数
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
