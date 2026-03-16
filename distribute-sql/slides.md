@@ -30,10 +30,11 @@ class: gap-8
 
 最近この本を読みました
 
-<div class="mt-6 text-lg font-semibold text-gray-800">
-  Web開発者のための［入門］Cloudflare Workers
+<div class="mt-6 text-xl font-semibold text-white">
+  「Web開発者のための［入門］Cloudflare Workers」
 </div>
 
+<br><br>
 <div class="mt-4 text-sm text-gray-600">
   そういえば自分あんまり Cloudflare のこと知らないなと思って軽い気持ちで手に取りました
 </div>
@@ -79,7 +80,7 @@ FaaS(Function as a Service)の一種で、AWS LambdaやGoogle Cloud Functionsの
 ### 構造
 
 <div class="flow-box my-4">
-  User<br>
+  User(Tokyo)<br>
   <span class="text-indigo-500">↓</span><br>
   Tokyo Edge Worker<br>
   <span class="text-indigo-500">↓</span><br>
@@ -117,9 +118,9 @@ FaaS(Function as a Service)の一種で、AWS LambdaやGoogle Cloud Functionsの
 ### 例
 
 <div class="flow-box text-left text-sm">
-  Tokyo User<br>
+  User(Tokyo)<br>
   <span class="text-indigo-500">↓</span><br>
-  Tokyo Worker（低レイテンシ）<br>
+  Tokyo Edge Worker（低レイテンシ）<br>
   <span class="text-red-500">↓ 遠いし、コネクションプール使えないから接続大変！</span><br>
   US Database (DBサーバー)
 </div>
@@ -382,13 +383,13 @@ class: gap-8
     Central DB vs Edge DB
   </div>
   <div class="mt-4 text-sm text-gray-500">
-    エッジコンピューティングの普及とともに、DBのあり方も変わりつつある
+    エッジコンピューティングの普及とともに、DBの新たなあり方が生まれた
   </div>
 </div>
 
 ---
 
-# 分散SQLはAIエージェント開発と相性が良い
+# 実は、分散SQLってAIエージェント開発と相性が良い
 
 <div class="grid grid-cols-2 gap-6 mt-6">
 
