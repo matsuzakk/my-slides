@@ -30,24 +30,24 @@ class: gap-8
 
 最近この本を読みました
 
-<div class="mt-6 text-xl font-semibold text-white">
+<div class="mt-6 text-2xl font-semibold text-white">
   「Web開発者のための［入門］Cloudflare Workers」
 </div>
 
 <br><br>
 <div class="mt-4 text-sm text-gray-600">
-  そういえば自分あんまり Cloudflare のこと知らないなと思って軽い気持ちで手に取りました
+  Hono触っててなんとなくAPIデプロイできてるけど、 Cloudflare のこと全然わかってないなと思ってポチりました
 </div>
 
 </div>
 
 ::right::
 
-<div class="flex flex-col items-center justify-center">
+<div class="flex flex-col items-center justify-center h-[480px]">
   <img
-    src="https://m.media-amazon.com/images/I/51YC4nivMfL._SY445_SX342_ML2_.jpg"
+    src="https://gihyo.jp/assets/images/cover/2026/9784297154387.jpg"
     alt="Web開発者のための［入門］Cloudflare Workers 表紙"
-    class="max-w-48 rounded-lg shadow-lg"
+    class="h-full w-auto rounded-lg shadow-lg object-contain"
   />
 </div>
 
@@ -61,14 +61,14 @@ class: gap-8
 
 ### 特徴
 
-FaaS(Function as a Service)の一種で、AWS LambdaやGoogle Cloud Functionsのようなもの
+FaaS(Function as a Service) <br>
+AWS LambdaやGoogle Cloud Functionsとは違い<span class="text-red-500">エッジ戦略</span>を取っている
 
-ただし、
 - **CDNのサーバー拠点(POP)でコード実行** 
   - ユーザーに最も近いエッジで処理することができる
 - **V8 isolate** 
   - 軽量・高速な実行(JSあるいはWASMで実行可能)
-- **低レイテンシ** 
+- **低レイテンシ (0ms Cold Start)** 
   - 地理的に近いため応答が速い
 
 </div>
@@ -145,11 +145,15 @@ class: gap-8
 
 エッジでDBも完結させる動きが始まった。
 
-<br><br>
+<br>
+
+そして、エッジDBにSQLiteを採用したサービスが登場。
+
+<br>
 
 ### ・Cloudflare D1 
 
-D1 は Workers と統合された SQLite
+Workers と統合された SQLite
 
 <br>
 
@@ -158,6 +162,8 @@ D1 は Workers と統合された SQLite
 libSQL ベースのエッジ分散DB
 
 </div>
+
+
 
 ::right::
 
@@ -188,6 +194,10 @@ class: gap-8
 
 <div class="space-y-4">
 
+SQLiteってモバイル開発のローカルストレージとして使ってなかったけ？
+
+<br><br>
+
 ### なぜSQLiteを選ぶのか？
 
 - **サーバ不要** — 組み込み型DB
@@ -195,8 +205,8 @@ class: gap-8
 - **非常に高速** — オーバーヘッドが小さい
 - **世界で最も使われているDB** — 組み込み・モバイルで圧倒的シェア
 
-<br><br>
-モバイル開発だとローカルストレージ的な使い方が多いですよね。
+
+
 
 </div>
 
@@ -358,9 +368,8 @@ class: gap-8
 <div class="text-center flex-1 max-w-xs">
   <div class="vs-badge left mb-4">Postgres world</div>
   <div class="space-y-2 text-left">
-    <div class="slide-card">PostgreSQL</div>
-    <div class="slide-card">Neon</div>
     <div class="slide-card">Supabase</div>
+    <div class="slide-card">Neon</div>
   </div>
 </div>
 
@@ -389,7 +398,7 @@ class: gap-8
 
 ---
 
-# 実は、分散SQLiteってAIエージェント開発と相性が良い
+# 分散SQLiteって実はAIエージェント開発と相性が良い
 
 <div class="grid grid-cols-2 gap-6 mt-6">
 
