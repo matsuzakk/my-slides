@@ -2,16 +2,14 @@
 theme: default
 title: Cloudflare Stack から学ぶ エッジコンピューティングにおける分散SQLite
 titleTemplate: "%s"
+layout: cover
+class: text-center
 info: |
   ## Cloudflare Stack から学ぶ エッジコンピューティングにおける分散SQLite
   Edge Compute / Distributed SQLite / DBアーキテクチャの変化
 drawings:
   persist: false
 transition: slide-left
----
----
-layout: cover
-class: text-center
 ---
 # Cloudflare Stack から学ぶ
 ## エッジコンピューティングにおける分散SQLite
